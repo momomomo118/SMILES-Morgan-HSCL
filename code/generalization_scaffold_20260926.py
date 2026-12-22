@@ -235,3 +235,5 @@ if __name__=='__main__':
     elif a.worker:worker(a.worker)
     elif a.run:run()
     else:p.error('Choose --prepare, --run or --worker NAME')
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

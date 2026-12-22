@@ -165,3 +165,5 @@ class BimodalCrossAttentionFusion(nn.Module):
             mask = mask.unsqueeze(-1).to(sequence.dtype)
             return (sequence * mask).sum(dim=1) / mask.sum(dim=1).clamp(min=1.0)
         raise ValueError(f"Unsupported pooling: {self.pooling}")
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

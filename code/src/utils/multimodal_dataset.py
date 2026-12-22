@@ -223,3 +223,5 @@ class MultimodalRTDataset(Dataset):
             item["condition_mask"] = torch.tensor(condition_mask, dtype=torch.float32)
         item.update(self._encode_smiles(encoder_smiles))
         return item
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

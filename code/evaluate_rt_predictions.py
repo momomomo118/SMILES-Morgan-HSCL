@@ -122,3 +122,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

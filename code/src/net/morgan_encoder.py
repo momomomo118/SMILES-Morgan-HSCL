@@ -120,3 +120,5 @@ class MorganMLPEncoder(nn.Module):
         sequence = pooled.unsqueeze(1)
         mask = torch.ones(sequence.size()[:2], dtype=torch.long, device=sequence.device)
         return EncoderOutput(sequence=sequence, pooled=pooled, mask=mask)
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

@@ -53,3 +53,5 @@ class IdentityProjectionHead(nn.Module):
         if self.normalize:
             return F.normalize(pooled, dim=-1)
         return pooled
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

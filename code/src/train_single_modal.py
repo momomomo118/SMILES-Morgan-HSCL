@@ -333,3 +333,5 @@ def run(default_mode: str | None = None) -> None:
 
 if __name__ == "__main__":
     run()
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

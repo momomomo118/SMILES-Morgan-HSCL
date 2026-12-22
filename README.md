@@ -2,6 +2,8 @@
 
 Source code, fixed datasets, archived predictions, model configurations, and checkpoint download instructions for MCRL retention-time prediction.
 
+For handoff, use the [model code map](docs/MODEL_HANDOFF.md) to find the files for each model, the inference and training entry points, and the checks to run first.
+
 MCRL denotes the complete SMRT framework: a SMILES/Morgan CCI ensemble and three independent PureGIN predictors combined at prediction level. The final archived predictor is:
 
 ~~~text

@@ -83,3 +83,5 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', type=Path, default=ROOT / 'data/reproduction')
     prepare(parser.parse_args().output_dir)
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

@@ -46,15 +46,15 @@
       "path": "code/evaluate_rt_predictions.py",
       "source": "code/evaluate_rt_predictions.py",
       "source_sha256": "22c17eb17f6667ba05cca67b8c9e35e90d83fed77e63472d8398d09db988acab",
-      "sha256": "22c17eb17f6667ba05cca67b8c9e35e90d83fed77e63472d8398d09db988acab",
-      "change": "verbatim"
+      "sha256": "047b18ad0c8434ac5445da6a2c9971e0e4768cb494cf655cf55b2632005ec419",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/generalization_frozen_20260926.py",
       "source": "code/generalization_frozen_20260926.py",
       "source_sha256": "2567b3d3e14a24e20a007bd37c6d66e8ee3038947d6e1eea5908b6c54c1ad719",
-      "sha256": "603ee44cae604ccead61eda51960d8e4cc93bbc8f74b40ba8603ab231e2d1676",
-      "change": "portable paths; LF line endings"
+      "sha256": "9ebaebbfc05ca771e5c4891dbeb8c005d349e6551d4e37e57889e2a8cd05a5c1",
+      "change": "portable paths; LF line endings; handoff timestamp"
     },
     {
       "path": "code/generalization_gin_features_20260926.py",
@@ -74,8 +74,8 @@
       "path": "code/generalization_scaffold_20260926.py",
       "source": "code/generalization_scaffold_20260926.py",
       "source_sha256": "1ef3bc4c0d3e0fc710f58bb5f7d291740efcd389840e419f1aaaaebd664924dd",
-      "sha256": "1ef3bc4c0d3e0fc710f58bb5f7d291740efcd389840e419f1aaaaebd664924dd",
-      "change": "verbatim"
+      "sha256": "9a02e221e3022de29d83d6ceeff4306de3b33c98dc0a5ad677a7b15681fdd3d1",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/generate_bilingual_vector_figures.py",
@@ -158,8 +158,8 @@
       "path": "code/predret_stack_full_ensemble_strict.py",
       "source": "code/predret_stack_full_ensemble_strict.py",
       "source_sha256": "f6b4664487348e078f6ce1bbda95202456a5faab3e858236919cdb2ce7f824f4",
-      "sha256": "f6b4664487348e078f6ce1bbda95202456a5faab3e858236919cdb2ce7f824f4",
-      "change": "verbatim"
+      "sha256": "9fe21a366b1451f2a98431ca679bb6009c25bd90dc41ae8b6b93919ca3f9d2f2",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/predret_transformer_lstm_strict.py",
@@ -249,8 +249,8 @@
       "path": "code/scripts/calibrate_supcr_ensemble.py",
       "source": "code/scripts/calibrate_supcr_ensemble.py",
       "source_sha256": "db9e22803bdf624c22a0aec38722c56310391491c5a7ba9a78a7520ba681ad6e",
-      "sha256": "db9e22803bdf624c22a0aec38722c56310391491c5a7ba9a78a7520ba681ad6e",
-      "change": "verbatim"
+      "sha256": "689c3e32e6fc61b4843034901f6520887f80729460ee3ad188461ca7a4eef170",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/scripts/generate_final_ablation_visuals.py",
@@ -319,8 +319,8 @@
       "path": "code/src/losses/supcr.py",
       "source": "code/src/losses/supcr.py",
       "source_sha256": "2e7d1229eacb5224ed6aa582ddf0a528490c234cfe3e6c16a99e3e5424f16f72",
-      "sha256": "2e7d1229eacb5224ed6aa582ddf0a528490c234cfe3e6c16a99e3e5424f16f72",
-      "change": "verbatim"
+      "sha256": "50b97f7c093f6b2580f883766c97e5ffcd5bbf63fcb4f7e33e0475eac8d244d9",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/losses/test_supcr_smoke.py",
@@ -340,85 +340,85 @@
       "path": "code/src/net/bimodal_fusion.py",
       "source": "code/src/net/bimodal_fusion.py",
       "source_sha256": "58a4daf595fcbb036d7b13de72ee2a0af3c2533abda870534355c9c0e6e1f891",
-      "sha256": "58a4daf595fcbb036d7b13de72ee2a0af3c2533abda870534355c9c0e6e1f891",
-      "change": "verbatim"
+      "sha256": "96c3e73eca30190312261a3410d212524f9107b3db96999f7b8aa5acb9b44cb5",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/net/morgan_encoder.py",
       "source": "code/src/net/morgan_encoder.py",
       "source_sha256": "74b3af627805eb59a14619dd8c15f563f215998b33b99693d622b45093ecb31c",
-      "sha256": "74b3af627805eb59a14619dd8c15f563f215998b33b99693d622b45093ecb31c",
-      "change": "verbatim"
+      "sha256": "ed1fc1abe7bb69982d867b699e0abdfd9d4ad0d71d49e21221e8295211d34779",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/net/multimodal_model.py",
       "source": "code/src/net/multimodal_model.py",
       "source_sha256": "cf5f7f3581fc233eb593a0ddf44978f4222f57c4f86694de4031ddff66bb291b",
-      "sha256": "cf5f7f3581fc233eb593a0ddf44978f4222f57c4f86694de4031ddff66bb291b",
-      "change": "verbatim"
+      "sha256": "a9151ef5fed3ef755a29665a3a3570a6e03c89c2db8b650243f8d5e2f2e6e88a",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/net/projection_head.py",
       "source": "code/src/net/projection_head.py",
       "source_sha256": "7244d71097bbd1f4c54e04cee2dd0b448585db6e08899220207890e477483b50",
-      "sha256": "7244d71097bbd1f4c54e04cee2dd0b448585db6e08899220207890e477483b50",
-      "change": "verbatim"
+      "sha256": "ab1437370bf006a020d2f885030e757b484dac165ef8bfa2306f8f0c5e619edb",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/net/smiles_encoder.py",
       "source": "code/src/net/smiles_encoder.py",
       "source_sha256": "e3d5196525941671bcf9a624bf61de4fef41178008e6740d61e3cf0d439020c9",
-      "sha256": "e3d5196525941671bcf9a624bf61de4fef41178008e6740d61e3cf0d439020c9",
-      "change": "verbatim"
+      "sha256": "f04ea9a95f19c9ef844b9b2da8f3cef180d965e5138e3bf602ed9b552e9c0bdc",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/train_morgan_only.py",
       "source": "code/src/train_morgan_only.py",
       "source_sha256": "8c138d87cd5dd342370820ee07c9d483f9a774dd485a1b2353943b23cfec8773",
-      "sha256": "8c138d87cd5dd342370820ee07c9d483f9a774dd485a1b2353943b23cfec8773",
-      "change": "verbatim"
+      "sha256": "329ea932b235b355c414d2617e9bda195c92d1cc94f5b324945b776b888a8444",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/train_multimodal.py",
       "source": "code/src/train_multimodal.py",
       "source_sha256": "50e7df137249b3cf01aeb5222c864dadd7d45ec100a6d10465a65332b29e62b1",
-      "sha256": "fabc06126f04d82301fca61b8676204df92418107a741cc5ac73b5af9f5247af",
-      "change": "portable paths; LF line endings"
+      "sha256": "8eed67025356e9cfe8045c6ca15aedb9e63f2adc1f387f71a8922d65f8117564",
+      "change": "portable paths; LF line endings; handoff timestamp"
     },
     {
       "path": "code/src/train_single_modal.py",
       "source": "code/src/train_single_modal.py",
       "source_sha256": "d58b3092d7e9b2898acd15fa1ea7aa897e632718b5fe8a045029f8f431441f7a",
-      "sha256": "5980635e127a0baa814efdbbdbc3ee102101b9e0a15e0eaab0a3a3fe6ff24c6a",
-      "change": "portable paths; LF line endings"
+      "sha256": "7a735d47da0d8fbd014fbbef6612bd44a68339dd9bf4f8792c0df277c9231f0a",
+      "change": "portable paths; LF line endings; handoff timestamp"
     },
     {
       "path": "code/src/train_smiles_only.py",
       "source": "code/src/train_smiles_only.py",
       "source_sha256": "5baa58471e3480c53c15dbfa1b4b0f0600f03ec05c017fa216a48a9f0958014f",
-      "sha256": "5baa58471e3480c53c15dbfa1b4b0f0600f03ec05c017fa216a48a9f0958014f",
-      "change": "verbatim"
+      "sha256": "1185fc3ebe24b0fa475d5024ed30e1f62f6aa473bcad9915183a964c355d92a8",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/utils/multimodal_dataset.py",
       "source": "code/src/utils/multimodal_dataset.py",
       "source_sha256": "da14a0fb3005a1cd7d5ca066893dd3f5c1234e5f41bafb34726dedccba323da4",
-      "sha256": "da14a0fb3005a1cd7d5ca066893dd3f5c1234e5f41bafb34726dedccba323da4",
-      "change": "verbatim"
+      "sha256": "b544c2f766963971ded5c48927c0ef2b76a72bb9cfc56e4e47c24aacdf807b58",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/utils/prepare_predret_data.py",
       "source": "code/src/utils/prepare_predret_data.py",
       "source_sha256": "fd4a351830b05136ef9b8852eaa6ac2be25261e17433421aaaf61699fceae418",
-      "sha256": "fd4a351830b05136ef9b8852eaa6ac2be25261e17433421aaaf61699fceae418",
-      "change": "verbatim"
+      "sha256": "299ff4c8dd921b4deab1d6810ad34de9991795281dea3aae6b921b69cecf9a5a",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/src/utils/prepare_unified_data.py",
       "source": "code/src/utils/prepare_unified_data.py",
       "source_sha256": "474111e12e57e7ce0865ae3983a1fa24a13881beea4c1beaf6766bb80163ec40",
-      "sha256": "474111e12e57e7ce0865ae3983a1fa24a13881beea4c1beaf6766bb80163ec40",
-      "change": "verbatim"
+      "sha256": "c9c6c1f0a99ce9058f1f40f25c2a5e558f77301947aa91721e0a5cffcd6f1e40",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/summarize_predret_repeated_runs.py",
@@ -438,8 +438,8 @@
       "path": "code/train_pure_gnn_for_ensemble.py",
       "source": "code/train_pure_gnn_for_ensemble.py",
       "source_sha256": "e3aee57f65744168e6053e65640f47ae1c5d7dff71873506b3af793d72e5ce72",
-      "sha256": "e3aee57f65744168e6053e65640f47ae1c5d7dff71873506b3af793d72e5ce72",
-      "change": "verbatim"
+      "sha256": "0bb7d5c900a1aaf058801b8d865635cebb4260a10911afa624288778d606c8d2",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "code/val_blend_gnn_fast.py",
@@ -452,15 +452,15 @@
       "path": "code/verify_reproduction.py",
       "source": "code/verify_reproduction.py",
       "source_sha256": "f8cef01631944dcd27f6b55246232b0f7e064685c3f172eef85add8dfe4d54c5",
-      "sha256": "f8cef01631944dcd27f6b55246232b0f7e064685c3f172eef85add8dfe4d54c5",
-      "change": "verbatim"
+      "sha256": "453854d2af97533b63bcc6ff588367e0b52be5f581bf32755214e24657af0df9",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "scripts/run_final_fusion_ccrl_gnn.py",
       "source": "scripts/run_final_fusion_ccrl_gnn.py",
       "source_sha256": "b49c9275cfc5a662cda74ee739c2241b6e6f978555b7969b20851706e28caf48",
-      "sha256": "b49c9275cfc5a662cda74ee739c2241b6e6f978555b7969b20851706e28caf48",
-      "change": "verbatim"
+      "sha256": "3723d87b7e7695bba179dc285b458f445b74d1079d59436bd67353245cfa533b",
+      "change": "verbatim; handoff timestamp"
     },
     {
       "path": "scripts/run_final_fusion_five_branch.py",
@@ -876,5 +876,41 @@
       "change": "publication documentation update"
     }
   ],
-  "hash_definitions": "source_sha256 identifies original inputs; sha256 identifies published file bytes. SOURCE_MANIFEST.json covers the complete current package."
+  "hash_definitions": "source_sha256 identifies original inputs; sha256 identifies published file bytes. SOURCE_MANIFEST.json covers the complete current package.",
+  "handoff": {
+    "timestamp": "2026-12-22T19:23:15+08:00",
+    "base_commit": "19cf351519b7f0b29010ecb9550d1d316d05ec0a",
+    "guide": "docs/MODEL_HANDOFF.md",
+    "name_watermark": {
+      "path": "tools/infer_mcrl_from_checkpoints.py",
+      "local_variable": "jym"
+    },
+    "files": [
+      "code/evaluate_rt_predictions.py",
+      "code/generalization_frozen_20260926.py",
+      "code/generalization_scaffold_20260926.py",
+      "code/predret_stack_full_ensemble_strict.py",
+      "code/scripts/calibrate_supcr_ensemble.py",
+      "code/src/losses/supcr.py",
+      "code/src/net/bimodal_fusion.py",
+      "code/src/net/morgan_encoder.py",
+      "code/src/net/multimodal_model.py",
+      "code/src/net/projection_head.py",
+      "code/src/net/smiles_encoder.py",
+      "code/src/train_morgan_only.py",
+      "code/src/train_multimodal.py",
+      "code/src/train_single_modal.py",
+      "code/src/train_smiles_only.py",
+      "code/src/utils/multimodal_dataset.py",
+      "code/src/utils/prepare_predret_data.py",
+      "code/src/utils/prepare_unified_data.py",
+      "code/train_pure_gnn_for_ensemble.py",
+      "code/verify_reproduction.py",
+      "scripts/run_final_fusion_ccrl_gnn.py",
+      "tools/infer_mcrl_from_checkpoints.py",
+      "tools/prepare_reproduction_data.py",
+      "tools/print_archived_commands.py",
+      "tools/verify_saved_predictions.py"
+    ]
+  }
 }

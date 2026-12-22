@@ -226,3 +226,5 @@ class FusionSupCRLoss(nn.Module):
 
     def forward(self, z_fusion: torch.Tensor, labels: torch.Tensor) -> torch.Tensor:
         return self.supcr(z_fusion, labels)
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

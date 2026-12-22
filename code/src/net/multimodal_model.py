@@ -270,3 +270,5 @@ def unfreeze_module(module: nn.Module) -> None:
 
     for param in module.parameters():
         param.requires_grad = True
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00

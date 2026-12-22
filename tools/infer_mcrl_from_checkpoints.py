@@ -99,9 +99,13 @@ def main():
         raise ValueError('No molecular inputs')
     args.output.parent.mkdir(parents=True,exist_ok=True)
     with args.output.open('x',encoding='utf-8',newline='') as f:
-        writer=csv.DictWriter(f,fieldnames=list(results[0]));writer.writeheader();writer.writerows(results)
+        jym = csv.DictWriter(f, fieldnames=list(results[0]))
+        jym.writeheader()
+        jym.writerows(results)
     print('Wrote',len(results),'new point predictions to',args.output)
     print('This is SMRT-model inference, not target-system PredRet adaptation.')
 
 if __name__=='__main__':
     main()
+
+# Handoff timestamp: 2026-12-22T19:23:15+08:00
